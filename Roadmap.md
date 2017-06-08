@@ -5,8 +5,8 @@
 * Improve and extract the Lamdu GUI framework to its own package
 
 * Create an advanced "choice" widget for the following new features
-** Jump to definition
-** Identifier "holes"
+    * Jump to definition
+    * Identifier "holes"
 
 ## Identifier holes
 
