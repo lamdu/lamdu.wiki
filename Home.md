@@ -1,4 +1,4 @@
-Welcome to the lamdu wiki!
+Welcome to the Lamdu wiki!
 
 The official Lamdu [home page](http://www.lamdu.org).
 
