@@ -39,7 +39,7 @@ For mutable/IO code - reference cycles can leak memory - so weak ref support wil
 
 Currently Lamdu compiles the entire codebase after every keypress.
 
-Lamdu should cache the type inference,, semantic analysis (shadow types) and compilation results of all definitions, so that fast incremental compilation upon changes is possible.
+Lamdu should cache the type inference, semantic analysis (shadow types) and compilation results of all definitions, so that fast incremental compilation upon changes is possible.
 
 # Collaborative development
 
