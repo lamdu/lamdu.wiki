@@ -8,6 +8,10 @@
     * Jump to definition
     * Identifier "holes"
 
+## Searchable help
+
+* Allow opening a search prompt that shows all valid actions with matching documentation/key words
+
 ## Identifier holes
 
 Lamdu should allow choosing existing tags to use in:
@@ -40,6 +44,12 @@ For mutable/IO code - reference cycles can leak memory - so weak ref support wil
 Currently Lamdu compiles the entire codebase after every keypress.
 
 Lamdu should cache the type inference, semantic analysis (shadow types) and compilation results of all definitions, so that fast incremental compilation upon changes is possible.
+
+## Searchable code
+
+* We should allow incrementally searching the visible screen for text.
+
+* We should allow searching the entire database for AST patterns
 
 # Collaborative development
 
